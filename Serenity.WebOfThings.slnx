@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+    <File Path="README.md" />
+    <File Path="release.json" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Serenity.WebOfThings.Playground/Serenity.WebOfThings.Playground.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Serenity.WebOfThings/Serenity.WebOfThings.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Serenity.WebOfThings.Tests/Serenity.WebOfThings.Tests.csproj" />
+  </Folder>
+</Solution>
